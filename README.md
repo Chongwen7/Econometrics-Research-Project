@@ -32,6 +32,9 @@ These findings represent statistical associations and should be interpreted with
 - **Software:** Stata
 - **Methods:** Ordinary Least Squares (OLS), multiple regression, hypothesis testing, logarithmic transformations, quadratic terms, interaction effects, and model selection
 
-## Repository Content
+- ## Repository Content
 
-- [Final research paper](./Econometrics%20Analysis%20with%20STATA.pdf), including literature review, variable selection, econometric model specifications, regression tables, statistical interpretation, and policy recommendations.
+- [Final research paper (PDF)](./Econometrics%20Analysis%20with%20STATA.pdf) – Research methodology, regression results, statistical interpretations, and policy recommendations.
+- [Stata source code](./GPA.do) – Variable transformations, model specifications, regression analysis, and hypothesis testing.
+
+The original student-level dataset is excluded to protect privacy.
