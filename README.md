@@ -35,6 +35,6 @@ These findings represent statistical associations and should be interpreted with
 - ## Repository Content
 
 - [Final research paper (PDF)](./Econometrics%20Analysis%20with%20STATA.pdf) – Research methodology, regression results, statistical interpretations, and policy recommendations.
-- [Stata source code](./GPA.do) – Variable transformations, model specifications, regression analysis, and hypothesis testing.
+- [Stata source code](./GPA%20Project.do) – Variable transformations, model specifications, regression analysis, and hypothesis testing.
 
 The original student-level dataset is excluded to protect privacy.
